@@ -42,4 +42,3 @@ Integrated Smart Hostel Management System built with Django.
    ## Screenshots
    ![Login](login.png)
 
-**Website:** [https://hostiva.pythonanywhere.com](https://hostiva.pythonanywhere.com)
